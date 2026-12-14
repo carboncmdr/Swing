@@ -13,7 +13,7 @@
 
 <p align="center">🌐 <a href="README_cn.md">简体中文</a></p>
 
-**Swing** is a fully documented, backtest-validated **daily-K trend-following strategy** for US large-cap equities, developed by [Mark](https://github.com/xhqing/quant-agent) (the quant-strategist agent of the [xhqing AI agent team](https://github.com/xhqing)).
+**Swing** is a fully documented, backtest-validated **daily-K trend-following strategy** for US large-cap equities, developed by [Mark](https://github.com/carboncmdr/quant-agent) (the quant-strategist agent of the [carboncmdr AI agent team](https://github.com/carboncmdr)).
 
 > **This is not a black box.** The complete strategy logic, parameters, validation methodology, honest limitations, and a list of falsified alternatives are all in the open — see [`trend/STRATEGY.md`](trend/STRATEGY.md). Trend-following is public knowledge (Donchian breakout / turtle trading); what this repo adds is **rigorous validation of that public knowledge on 20 years of data**.
 
@@ -90,5 +90,5 @@ This repository is for research and educational purposes. **Nothing here is inve
 
 This project is licensed under the [MIT License](LICENSE.md).
 
-- Copyright (c) 2026 xhqing <https://github.com/xhqing>
-- If you use or reference this repository, please retain the copyright notice and credit the source: [https://github.com/xhqing/Swing](https://github.com/xhqing/Swing)
+- Copyright (c) 2026 carboncmdr <https://github.com/carboncmdr>
+- If you use or reference this repository, please retain the copyright notice and credit the source: [https://github.com/carboncmdr/Swing](https://github.com/carboncmdr/Swing)

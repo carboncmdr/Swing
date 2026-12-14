@@ -2,6 +2,12 @@
 
 ## [未发布]
 
+### 变更（版权、署名与自仓库链接里的用户名 xhqing 改为 carboncmdr，2026-12-14）
+
+- **为什么改**：GitHub 用户名已由 xhqing 改为 carboncmdr，全团队统一把版权归属说明、署名与指向自己仓库的链接改成新用户名。
+- **改了什么**：`README.md` / `README_cn.md`（署名、体系表、引用与版权行）、`LICENSE.md`、`AGENTS.md`、`engine/data.py`（`BACKUP_REPO` 常量）、`engine/schema.md`、`.commit-cache.md`，共 22 处。历史条目按规则保留原样。
+- **回归风险**：无——只改用户名文字与链接；`BACKUP_REPO` 随账号迁移仍指向同一私有仓库。
+
 ### 变更（会话角色改三级：subLeader / Worker，2026-11-25）
 
 - **为什么改**：用户 2026-11-25 把全团队 Leader / Worker 重定义为三级（agentLeader = Agent 项目主工作区 main；subLeader = 子项目主工作区 main；Worker = 任何项目的非 main 分支 worktree），全局规则与注册表已改。本仓库旧口径「任何分支 / worktree 的会话都是 Worker」会把主工作区 main 的会话误当成 Worker，让它建不了 worktree、合不了 PR、发不了版。

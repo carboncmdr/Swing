@@ -1,6 +1,6 @@
 # Swing（日 K 趋势跟随策略）
 
-**Swing** 是量化策略 agent **Mark**（[quant-agent](https://github.com/xhqing/quant-agent)）名下的子项目。2026-11-08 曾并入 quant-agent 成为目录，2026-11-23 抽回为独立仓库——两段历史都在本仓库提交记录里。
+**Swing** 是量化策略 agent **Mark**（[quant-agent](https://github.com/carboncmdr/quant-agent)）名下的子项目。2026-11-08 曾并入 quant-agent 成为目录，2026-11-23 抽回为独立仓库——两段历史都在本仓库提交记录里。
 
 日 K 趋势跟随策略工具集（美股大盘股，Python，完整文档 + 回测验证 + 可信度标定）。
 
